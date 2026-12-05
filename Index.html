@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="L13Much Games — discover free browser games, puzzles, arcade classics and more.">
+<meta name="theme-color" content="#090b14">
+<title>L13Much Games | Free Online Games</title>
+<style>
+:root{--bg:#090b14;--panel:#121727;--panel2:#1a2235;--line:#29334b;--text:#f5f7ff;--muted:#a6b0c7;--purple:#9b75ff;--cyan:#55d8ef}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#25204c 0,transparent 45%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 28px));margin:auto}
+header{padding:22px 0 16px;border-bottom:1px solid #ffffff12;background:#090b14c9;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:950;letter-spacing:-1.2px;font-size:clamp(22px,5vw,31px)}.brand span{color:var(--purple)}.tag{font-size:11px;font-weight:800;letter-spacing:1px;color:#d5c8ff;background:#32245b;padding:7px 10px;border:1px solid #6d51b5;border-radius:99px}
+.hero{padding:34px 0 22px}.eyebrow{color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(34px,8vw,58px);line-height:1.02;letter-spacing:-2px;margin:10px 0}.hero h1 em{font-style:normal;color:var(--purple)}.hero p{color:var(--muted);max-width:560px;line-height:1.6;margin:0 0 22px}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap}.search{flex:1;min-width:210px;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px 15px;color:var(--text);font:inherit;outline:none}.search:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9b75ff20}
+.filters{display:flex;gap:8px;overflow:auto;padding:18px 0 8px;scrollbar-width:none}.filters button{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:99px;font-weight:700}.filters button.active{background:#30234f;border-color:#8b68e8;color:white}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:20px 0 14px}.sectionhead h2{font-size:20px;margin:0}.count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:38px}
+.game{background:linear-gradient(145deg,#171e31,#101523);border:1px solid var(--line);border-radius:17px;padding:14px;min-width:0;transition:.18s}.game:hover{transform:translateY(-2px);border-color:#7258b5}
+.art{height:88px;border-radius:12px;display:grid;place-items:center;font-size:42px;background:linear-gradient(135deg,#30234e,#172d46);margin-bottom:12px}
+.game:nth-child(3n+2) .art{background:linear-gradient(135deg,#3b2448,#1d3650)}.game:nth-child(3n) .art{background:linear-gradient(135deg,#183f4c,#30244d)}
+.game h3{font-size:15px;margin:0 0 5px}.game p{font-size:12px;color:var(--muted);line-height:1.45;min-height:34px;margin:0 0 12px}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:8px}.play{display:inline-block;text-decoration:none;background:var(--purple);color:#100d1b;font-weight:900;font-size:12px;padding:9px 13px;border-radius:10px}.source{font-size:10px;color:var(--muted)}
+footer{border-top:1px solid #ffffff15;padding:22px 0 32px;color:var(--muted);font-size:12px;line-height:1.6}.empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:15px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.art{height:110px}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hero{padding-top:48px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand">L13Much <span>Games</span></div><div class="tag">FREE PLAY • WEB GAMES</div></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">Your next game starts here</div>
+<h1>PLAY MORE.<br><em>SCROLL LESS.</em></h1>
+<p>Discover free browser games, quick puzzles and arcade favorites. Tap a game to play on its original website.</p>
+<div class="searchrow"><input id="search" class="search" type="search" placeholder="🔎  Search games..." aria-label="Search games"></div>
+<nav class="filters" aria-label="Game categories">
+<button class="active" data-cat="All">All games</button><button data-cat="Puzzle">🧩 Puzzle</button><button data-cat="Arcade">🕹️ Arcade</button><button data-cat="Cards">🃏 Cards</button><button data-cat="Board">♟️ Board</button>
+</nav>
+</section>
+<section>
+<div class="sectionhead"><h2>🎮 Game library</h2><div class="count" id="count">16 games</div></div>
+<div class="grid" id="games">
+<article class="game" data-name="Minesweeper" data-cat="Puzzle"><div class="art">💣</div><h3>Minesweeper</h3><p>Clear the board using logic and careful moves.</p><div class="actions"><a class="play" href="https://tibogames.com/minesweeper/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Solitaire" data-cat="Cards"><div class="art">🂡</div><h3>Solitaire</h3><p>Sort the cards into four suit piles.</p><div class="actions"><a class="play" href="https://tibogames.com/solitaire/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Tower of Hanoi" data-cat="Puzzle"><div class="art">🗼</div><h3>Tower of Hanoi</h3><p>Move every disc while following the rules.</p><div class="actions"><a class="play" href="https://tibogames.com/tower-of-hanoi/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Peg Solitaire" data-cat="Puzzle"><div class="art">🔵</div><h3>Peg Solitaire</h3><p>Jump pegs until only one remains.</p><div class="actions"><a class="play" href="https://tibogames.com/peg-solitaire/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Snake" data-cat="Arcade"><div class="art">🐍</div><h3>Snake</h3><p>Collect items and avoid running into yourself.</p><div class="actions"><a class="play" href="https://tibogames.com/snake/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Tic Tac Toe" data-cat="Board"><div class="art">⭕</div><h3>Tic Tac Toe</h3><p>Try to line up three marks to win.</p><div class="actions"><a class="play" href="https://tibogames.com/tic-tac-toe/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Bubblenado" data-cat="Arcade"><div class="art">🫧</div><h3>Bubblenado</h3><p>A colorful bubble-matching challenge.</p><div class="actions"><a class="play" href="https://tibogames.com/bubblenado/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Brick Breaker" data-cat="Arcade"><div class="art">🧱</div><h3>Brick Breaker</h3><p>Bounce the ball and clear the bricks.</p><div class="actions"><a class="play" href="https://tibogames.com/brick-breaker/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Mahjong" data-cat="Puzzle"><div class="art">🀄</div><h3>Mahjong</h3><p>Match open tiles and clear the board.</p><div class="actions"><a class="play" href="https://tibogames.com/mahjong/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Bubble Shooter" data-cat="Arcade"><div class="art">🎯</div><h3>Bubble Shooter</h3><p>Match bubbles to clear each level.</p><div class="actions"><a class="play" href="https://tibogames.com/bubble-shooter/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Sudoku" data-cat="Puzzle"><div class="art">🔢</div><h3>Sudoku</h3><p>Fill the grid without repeating numbers.</p><div class="actions"><a class="play" href="https://tibogames.com/sudoku/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="2048" data-cat="Puzzle"><div class="art">🔲</div><h3>2048</h3><p>Combine matching tiles to reach 2048.</p><div class="actions"><a class="play" href="https://tibogames.com/2048/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Spider Solitaire" data-cat="Cards"><div class="art">🕷️</div><h3>Spider Solitaire</h3><p>Build descending card sequences.</p><div class="actions"><a class="play" href="https://tibogames.com/spider-solitaire/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="FreeCell" data-cat="Cards"><div class="art">🃏</div><h3>FreeCell</h3><p>Plan card moves using four free cells.</p><div class="actions"><a class="play" href="https://tibogames.com/freecell/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Four in a Row" data-cat="Board"><div class="art">🔴</div><h3>Four in a Row</h3><p>Connect four pieces before your opponent.</p><div class="actions"><a class="play" href="https://tibogames.com/four-in-a-row/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+<article class="game" data-name="Block Puzzle" data-cat="Puzzle"><div class="art">🧩</div><h3>Block Puzzle</h3><p>Fit the shapes together and clear lines.</p><div class="actions"><a class="play" href="https://tibogames.com/block-puzzle/" target="_blank" rel="noopener">PLAY NOW ↗</a><span class="source">Tibo Games</span></div></article>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> L13Much Games. Game names and games belong to their respective creators. Games open on their original websites. This is an independent fan-made game directory and is not affiliated with Tibo Games.</div></footer>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('.game')], buttons=[...document.querySelectorAll('.filters button')], count=document.getElementById('count');let category='All';
+function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(card=>{const matchName=card.dataset.name.toLowerCase().includes(q);const matchCat=category==='All'||card.dataset.cat===category;card.hidden=!(matchName&&matchCat);if(!card.hidden)shown++;});count.textContent=shown+' game'+(shown===1?'':'s');}
+search.addEventListener('input',update);buttons.forEach(btn=>btn.addEventListener('click',()=>{category=btn.dataset.cat;buttons.forEach(b=>b.classList.toggle('active',b===btn));update();}));document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
